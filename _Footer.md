@@ -1,1 +1,1 @@
-Lets get right into the commands!
+Join Mishu's support server [here.](https://discord.gg/cmq8E4k)
