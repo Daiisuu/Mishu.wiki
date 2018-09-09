@@ -10,4 +10,5 @@
 ## Command List:
 
 > Note: Mishu needs Send Messages, Embed Links and Attach Files Permissions to work.
+
 > Use ;;Help to check all commands list.
