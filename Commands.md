@@ -1,6 +1,13 @@
 ## Prefix
 The prefix for Mishu is `;;`
 
+| Command | Description |
+| --- | --- |
+| `KICK` | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
+
 ## Moderation
 * `KICK` | Kicks someone out of your server.
 
