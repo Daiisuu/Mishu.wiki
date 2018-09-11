@@ -2,13 +2,13 @@
 The prefix for Mishu is `;;`
 
 ## Moderation
-`;;kick @user [reason]`
+`KICK` | Kicks someone out of your server.
 
-`;;ban @user [reason]`
+`BAN` | Bans someoone from your server.
 
-`;;warn @user [reason]`
+`WARN` | Warns someone in your server and posts it in `#reports` channel.
 
-`;;report @user [reason]`
+`REPORT` | Reports someone in your server and sends the report to `#reports` channel.
 
 ## Fun
 `;;cuddle @user`
