@@ -26,19 +26,23 @@ The prefix for Mishu is `;;`
 | `SAY` | (Only ADMIN). The bot will say what you want! | 
 
 ## Music
-`;;add [youtube link]`
+| Command | Description |
+| --- | --- |
+| `JOIN` | Starting command makes Mishu join the voice channel where you are in. | 
+| `ADD (Youtube Link)` | Add a song to the current queue. |
+| `PLAY` | Plays a particular YouTube link or starts the current queue.  |
+| `SKIP` | Skips the current song and plays the next in queue. |
+| `QUEUE` | Shows the queued music on your server. |
+| `PAUSE` | Pauses the Playback of the Music Player. |
+| `RESUME`| Resumes the Playback of the Music Player |
+| `VOLUME+`| Increase volume by 2%. |
+| `VOLUME-`| Decrease volume by 2% |
+| `LEAVE`| Forces  Mishu to leave the channel by eliminating all songs in queue |
 
-`;;play`
-
-`;;join`
-
-`;;queue`
-
-`;;leave`
-
-`;;skip`
 
 ## NSFW
-`;;lewd`
-
-`;;boobs`
+| Command | Description |
+| --- | --- |
+|`HENTAI` | Random hentai GIF/pictures. |
+|`BOOBS`| This is where Mishu will show you some oppais. I'm sure you would love this! |
+|`LEWD`| Random lewd GIF |
