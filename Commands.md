@@ -1,21 +1,14 @@
 ## Prefix
 The prefix for Mishu is `;;`
 
+## Moderation
 | Command | Description |
 | --- | --- |
-| `KICK` | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| `KICK` | Kicks someone out of your server. |
+| `BAN` | Bans someoone from your server. |
+| `WARN` | Warns someone in your server and posts it in `#reports` channel. |
+| `REPORT` |Reports someone in your server and sends the report to `#reports` channel. |
 
-
-
-## Moderation
-* `KICK` | Kicks someone out of your server.
-
-* `BAN` | Bans someoone from your server.
-
-* `WARN` | Warns someone in your server and posts it in `#reports` channel.
-
-* `REPORT` | Reports someone in your server and sends the report to `#reports` channel.
 
 ## Fun
 * `CUDDLE` | Cuddles the mentioned user.
