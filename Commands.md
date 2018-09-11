@@ -2,22 +2,28 @@
 The prefix for Mishu is `;;`
 
 ## Moderation
-`KICK` | Kicks someone out of your server.
+* `KICK` | Kicks someone out of your server.
 
-`BAN` | Bans someoone from your server.
+* `BAN` | Bans someoone from your server.
 
-`WARN` | Warns someone in your server and posts it in `#reports` channel.
+* `WARN` | Warns someone in your server and posts it in `#reports` channel.
 
-`REPORT` | Reports someone in your server and sends the report to `#reports` channel.
+* `REPORT` | Reports someone in your server and sends the report to `#reports` channel.
 
 ## Fun
-`;;cuddle @user`
+* `CUDDLE` | Cuddles the mentioned user.
 
-`;;coinflip`
+* `COINFLIP` |  Heads or tails, the die is cast.
 
-`;;taunt @user`
+* `TAUNT` | Mock the mentioned person.
 
-`;;hug @user`
+* `HUG` |
+
+* `TAUNT`
+
+* `TAUNT`
+
+* `TAUNT`
 
 `;;kiss @user`
 
