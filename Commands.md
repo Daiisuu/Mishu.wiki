@@ -11,29 +11,19 @@ The prefix for Mishu is `;;`
 
 
 ## Fun
-* `CUDDLE` | Cuddles the mentioned user.
-
-* `COINFLIP` |  Heads or tails, the die is cast.
-
-* `TAUNT` | Mock the mentioned person.
-
-* `HUG` |
-
-* `TAUNT`
-
-* `TAUNT`
-
-* `TAUNT`
-
-`;;kiss @user`
-
-`;;bit @user`
-
-`;;karate @user`
-
-`;;avatar @user`
-
-`;;randompuppy`
+| Command | Description |
+| --- | --- |
+| `CUDDLE` | Cuddles the mentioned user. |
+| `COINFLIP` | Heads or tails, the die is cast. |
+| `TAUNT` | Mock the mentioned person. |
+| `HUG` | Hugs the mentioned user. |
+| `KISS` | Kiss the mentioned user. |
+| `BITE ` | Bites the mentioned user. |
+| `KARATE` | Kicks the mentioned user's ass. |
+| `AVATAR` | Shows you your avatar, and an another person's avatar if you mentioned someone. | 
+| `RANDOMPUPPY` | Shows you a random puppy! | 
+| `REACT` | Send a message with heart reactions | 
+| `SAY` | (Only ADMIN). The bot will say what you want! | 
 
 ## Music
 `;;add [youtube link]`
