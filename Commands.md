@@ -60,7 +60,7 @@ The prefix for Mishu is `;;`
 | `LEWDNEKO` | Show a random Neko lewd gif. |
 | `BLOWJOB` | Well, do I have to explain? 7u7 |
 
-##MANAGEMENT
+## MANAGEMENT
 | Command | Description |
 | --- | --- |
 |`HELP`| Shows all Mishu's commands |
