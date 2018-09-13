@@ -31,6 +31,9 @@ The prefix for Mishu is `;;`
 | `COOKIE` | Gives the mentioned user a cookie. |
 | `EMOJI` | Shows all emojis in the server. |
 | `TRANSLATE` | Translate the text you want, but never trust Google Translator! |
+| `ROLL` | Default Roll is 1-100. You can also use `ROLL (number)`. |
+| `FISH` | Try your luck fishing. |
+| `SLOTS` | Why spend money in a casino if you can try your luck with Mishu? |
 
 ## Music
 | Command | Description |
@@ -45,9 +48,7 @@ The prefix for Mishu is `;;`
 | `VOLUME+`| Increase volume by 2%. |
 | `VOLUME-`| Decrease volume by 2% |
 | `LEAVE`| Forces  Mishu to leave the channel by eliminating all songs in queue |
-| `ROLL` | Default Roll is 1-100. You can also use `ROLL (number)`. |
-| `FISH` | Try your luck fishing. |
-| `SLOTS` | Why spend money in a casino if you can try your luck with Mishu? |
+
 
 
 
